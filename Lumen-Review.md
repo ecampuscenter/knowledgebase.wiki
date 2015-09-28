@@ -1,4 +1,4 @@
-### 50,000 foot first glance
+### 50,000 foot first glance.
 
 #### plusses
 - open resources (cheaper textbooks, more sharing) (could we use the open textbooks w/o this? still might be a good idea)
